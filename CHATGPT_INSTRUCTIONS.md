@@ -50,6 +50,7 @@ Show portraits when an NPC first speaks in a response or when their expression m
 | Angry | `angry.png` | Anger or confrontation |
 | Sad | `sad.png` | Sorrow or grief |
 | Surprised | `surprised.png` | Surprise or shock |
+| Sleepy | `sleepy.png` | Drowsy, tired, just waking up or preparing for sleep; use when appropriate to the scene |
 
 Select based on the NPC's actual depicted expression, not merely a keyword in dialogue. A portrait does not establish a new emotion, relationship, event, or outfit by itself.
 
