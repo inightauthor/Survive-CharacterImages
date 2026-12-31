@@ -10,7 +10,8 @@
     "serious",
     "angry",
     "sad",
-    "surprised"
+    "surprised",
+    "flirty"
   ],
   "fallback": [
     "requested expression",
