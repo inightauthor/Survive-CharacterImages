@@ -2,7 +2,7 @@
 
 A portrait library for character dialogue. Each character has their own folder under `characters/`.
 
-## Uploading portraits
+## Standard emotes (9 portraits per character)
 
 Use lowercase character folders and expression filenames, with PNG images:
 
@@ -12,11 +12,11 @@ Use lowercase character folders and expression filenames, with PNG images:
 | `laughing.png` | Laughing |
 | `blushing.png` | Blushing |
 | `flirty.png` | Flirty or playful affection |
-| `combat.png` | Combat-ready portrait |
 | `serious.png` | Serious |
 | `angry.png` | Angry |
 | `sad.png` | Sad |
 | `surprised.png` | Surprised |
+| `combat.png` | Combat-ready portrait |
 
 Example: `characters/lisa/laughing.png` or `characters/livy/base.png`.
 
