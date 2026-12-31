@@ -2,7 +2,7 @@
 
 A portrait library for character dialogue. Each character has their own folder under `characters/`.
 
-## Standard emotes (9 portraits per character)
+## Standard emotes (10 portraits per character)
 
 Use lowercase character folders and expression filenames, with PNG images:
 
@@ -17,6 +17,7 @@ Use lowercase character folders and expression filenames, with PNG images:
 | `sad.png` | Sad |
 | `surprised.png` | Surprised |
 | `combat.png` | Combat-ready portrait |
+| `combat_damaged.png` | Combat portrait at 50% HP or less |
 
 Example: `characters/lisa/laughing.png` or `characters/livy/base.png`.
 
@@ -37,3 +38,5 @@ Choose the expression appropriate to the dialogue. If it is not available, use t
 Read [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md) for the tested 100-pixel side-by-side dialogue presentation, exact raw image URLs, expression and outfit selection, and fallback rules. The [portrait registry](portraits.json) lists registered files; verify new uploads before using them.
 
 The base portrait may be happy or smiling; use the base portrait for ordinary happy expressions. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
+
+During combat, use `combat_damaged.png` when current HP is at or below 50% of maximum HP (including exactly 50%). Above 50%, use `combat.png`. If the damaged portrait is unavailable, fall back to the standard combat portrait, then the existing base/text-only fallback rules. This is a visual rule only and does not change combat mechanics.
