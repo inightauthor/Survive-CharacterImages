@@ -8,11 +8,12 @@ Use lowercase character folders and expression filenames, with PNG images:
 
 | Filename | Expression |
 | --- | --- |
-| `base.png` | Base |
+| `base.png` | Default (may be happy or smiling) |
 | `happy.png` | Happy |
 | `laughing.png` | Laughing |
 | `blushing.png` | Blushing |
 | `flirty.png` | Flirty or playful affection |
+| `combat.png` | Combat-ready portrait |
 | `serious.png` | Serious |
 | `angry.png` | Angry |
 | `sad.png` | Sad |
@@ -35,3 +36,5 @@ Choose the expression appropriate to the dialogue. If it is not available, use t
 ## ChatGPT / Game Master guide
 
 Read [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md) for the tested 100-pixel side-by-side dialogue presentation, exact raw image URLs, expression and outfit selection, and fallback rules. The [portrait registry](portraits.json) lists registered files; verify new uploads before using them.
+
+The base portrait may be happy or smiling; a separate happy portrait is optional. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
