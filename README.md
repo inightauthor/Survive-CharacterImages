@@ -9,7 +9,6 @@ Use lowercase character folders and expression filenames, with PNG images:
 | Filename | Expression |
 | --- | --- |
 | `base.png` | Default (may be happy or smiling) |
-| `happy.png` | Happy |
 | `laughing.png` | Laughing |
 | `blushing.png` | Blushing |
 | `flirty.png` | Flirty or playful affection |
@@ -19,7 +18,7 @@ Use lowercase character folders and expression filenames, with PNG images:
 | `sad.png` | Sad |
 | `surprised.png` | Surprised |
 
-Example: `characters/lisa/happy.png` or `characters/livy/base.png`.
+Example: `characters/lisa/laughing.png` or `characters/livy/base.png`.
 
 Keep the same framing and proportions for each character's expressions. A base portrait is recommended before adding alternatives. Empty folders are placeholders, not actual images.
 
@@ -37,4 +36,4 @@ Choose the expression appropriate to the dialogue. If it is not available, use t
 
 Read [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md) for the tested 100-pixel side-by-side dialogue presentation, exact raw image URLs, expression and outfit selection, and fallback rules. The [portrait registry](portraits.json) lists registered files; verify new uploads before using them.
 
-The base portrait may be happy or smiling; a separate happy portrait is optional. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
+The base portrait may be happy or smiling; use the base portrait for ordinary happy expressions. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
