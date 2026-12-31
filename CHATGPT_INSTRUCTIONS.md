@@ -45,6 +45,7 @@ Show portraits when an NPC first speaks in a response or when their expression m
 | Blushing | `blushing.png` | Embarrassment or visible fluster |
 | Flirty | `flirty.png` | Playful romantic teasing or flirtation |
 | Combat | `combat.png` | Battle-ready appearance during combat; match current equipment |
+| Combat damaged | `combat_damaged.png` | During combat when current HP is 50% or less of maximum HP |
 | Serious | `serious.png` | Focus, concern, important discussion |
 | Angry | `angry.png` | Anger or confrontation |
 | Sad | `sad.png` | Sorrow or grief |
@@ -77,3 +78,5 @@ Never substitute another character, search the web for a similar face, or guess 
 - Update the registry when new files are added. Do not publish private campaign data in this public repository.
 
 The base portrait may be happy or smiling; use the base portrait for ordinary happy expressions. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
+
+During combat, use `combat_damaged.png` when current HP is at or below 50% of maximum HP (including exactly 50%). Above 50%, use `combat.png`. If the damaged portrait is unavailable, fall back to the standard combat portrait, then the existing base/text-only fallback rules. This is a visual rule only and does not change combat mechanics.
