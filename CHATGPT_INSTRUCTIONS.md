@@ -40,11 +40,12 @@ Show portraits when an NPC first speaks in a response or when their expression m
 
 | Expression | Filename | Use when |
 | --- | --- | --- |
-| Base | `base.png` | Neutral or ordinary dialogue |
+| Base | `base.png` | Ordinary dialogue; may be happy or smiling |
 | Happy | `happy.png` | Warmth, happiness, smiling |
 | Laughing | `laughing.png` | Laughter or playful amusement |
 | Blushing | `blushing.png` | Embarrassment or visible fluster |
 | Flirty | `flirty.png` | Playful romantic teasing or flirtation |
+| Combat | `combat.png` | Battle-ready appearance during combat; match current equipment |
 | Serious | `serious.png` | Focus, concern, important discussion |
 | Angry | `angry.png` | Anger or confrontation |
 | Sad | `sad.png` | Sorrow or grief |
@@ -75,3 +76,5 @@ Never substitute another character, search the web for a similar face, or guess 
 - Consistent framing and appearance across expressions.
 - Keep the original uploaded image paths and links intact.
 - Update the registry when new files are added. Do not publish private campaign data in this public repository.
+
+The base portrait may be happy or smiling; a separate happy portrait is optional. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
