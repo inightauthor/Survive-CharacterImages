@@ -11,7 +11,8 @@
     "angry",
     "sad",
     "surprised",
-    "flirty"
+    "flirty",
+    "combat"
   ],
   "fallback": [
     "requested expression",
