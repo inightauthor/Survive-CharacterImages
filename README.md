@@ -12,6 +12,7 @@ Use lowercase character folders and expression filenames, with PNG images:
 | `happy.png` | Happy |
 | `laughing.png` | Laughing |
 | `blushing.png` | Blushing |
+| `flirty.png` | Flirty or playful affection |
 | `serious.png` | Serious |
 | `angry.png` | Angry |
 | `sad.png` | Sad |
