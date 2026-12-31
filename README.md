@@ -2,7 +2,7 @@
 
 A portrait library for character dialogue. Each character has their own folder under `characters/`.
 
-## Standard emotes (10 portraits per character)
+## Standard emotes (11 portraits per character)
 
 Use lowercase character folders and expression filenames, with PNG images:
 
@@ -16,6 +16,7 @@ Use lowercase character folders and expression filenames, with PNG images:
 | `angry.png` | Angry |
 | `sad.png` | Sad |
 | `surprised.png` | Surprised |
+| `sleepy.png` | Sleepy, drowsy or just waking up |
 | `combat.png` | Combat-ready portrait |
 | `combat_damaged.png` | Combat portrait at 50% HP or less |
 
