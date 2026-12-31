@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "format": "png",
+  "directory": "characters",
+  "expressions": [
+    "base",
+    "happy",
+    "laughing",
+    "blushing",
+    "serious",
+    "angry",
+    "sad",
+    "surprised"
+  ],
+  "fallback": [
+    "requested expression",
+    "base",
+    "text only"
+  ],
+  "characters": {
+    "lisa": {
+      "directory": "characters/lisa/",
+      "portraits": {
+        "base": "characters/lisa/base.png"
+      }
+    },
+    "livy": {
+      "directory": "characters/livy/",
+      "portraits": {}
+    },
+    "claire": {
+      "directory": "characters/claire/",
+      "portraits": {}
+    },
+    "sofia": {
+      "directory": "characters/sofia/",
+      "portraits": {}
+    },
+    "daniel": {
+      "directory": "characters/daniel/",
+      "portraits": {}
+    },
+    "marcus": {
+      "directory": "characters/marcus/",
+      "portraits": {}
+    },
+    "natalie": {
+      "directory": "characters/natalie/",
+      "portraits": {}
+    },
+    "naomi": {
+      "directory": "characters/naomi/",
+      "portraits": {}
+    },
+    "aldren": {
+      "directory": "characters/aldren/",
+      "portraits": {}
+    },
+    "veyr": {
+      "directory": "characters/veyr/",
+      "portraits": {}
+    },
+    "nhal": {
+      "directory": "characters/nhal/",
+      "portraits": {}
+    },
+    "elara": {
+      "directory": "characters/elara/",
+      "portraits": {}
+    },
+    "vaelis": {
+      "directory": "characters/vaelis/",
+      "portraits": {}
+    },
+    "felix": {
+      "directory": "characters/felix/",
+      "portraits": {}
+    },
+    "fred": {
+      "directory": "characters/fred/",
+      "portraits": {}
+    },
+    "freya": {
+      "directory": "characters/freya/",
+      "portraits": {}
+    }
+  }
+}
