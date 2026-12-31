@@ -30,3 +30,7 @@ https://raw.githubusercontent.com/inightauthor/Survive-CharacterImages/main/char
 Choose the expression appropriate to the dialogue. If it is not available, use the character's base portrait; if that is missing, use text only. Do not substitute an unrelated image. The original root-level `Lisa_Chat_base.png` is retained for compatibility.
 
 `portraits.json` indexes the currently registered portraits. When uploading new images, add their paths to the corresponding character's `portraits` entry. Keep private campaign records out of this public repository.
+
+## ChatGPT / Game Master guide
+
+Read [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md) for the tested 100-pixel side-by-side dialogue presentation, exact raw image URLs, expression and outfit selection, and fallback rules. The [portrait registry](portraits.json) lists registered files; verify new uploads before using them.
