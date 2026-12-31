@@ -41,7 +41,6 @@ Show portraits when an NPC first speaks in a response or when their expression m
 | Expression | Filename | Use when |
 | --- | --- | --- |
 | Base | `base.png` | Ordinary dialogue; may be happy or smiling |
-| Happy | `happy.png` | Warmth, happiness, smiling |
 | Laughing | `laughing.png` | Laughter or playful amusement |
 | Blushing | `blushing.png` | Embarrassment or visible fluster |
 | Flirty | `flirty.png` | Playful romantic teasing or flirtation |
@@ -59,9 +58,9 @@ Default portraits retain the filenames above. Additional outfit variants can use
 
 - `characters/lisa/combat_base.png`
 - `characters/lisa/combat_serious.png`
-- `characters/lisa/casual_happy.png`
+- `characters/lisa/casual_flirty.png`
 
-Register the exact paths under the character's existing `portraits` object using keys such as `combat_base` or `casual_happy`. Choose outfit variants only when consistent with established current clothing, gear and scene. Do not infer new outfits from available artwork.
+Register the exact paths under the character's existing `portraits` object using keys such as `combat_base` or `casual_flirty`. Choose outfit variants only when consistent with established current clothing, gear and scene. Do not infer new outfits from available artwork.
 
 ## 6. Fallback order
 
@@ -77,4 +76,4 @@ Never substitute another character, search the web for a similar face, or guess 
 - Keep the original uploaded image paths and links intact.
 - Update the registry when new files are added. Do not publish private campaign data in this public repository.
 
-The base portrait may be happy or smiling; a separate happy portrait is optional. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
+The base portrait may be happy or smiling; use the base portrait for ordinary happy expressions. Use `combat.png` for the standard combat portrait, with optional outfit-specific expression variants where available.
