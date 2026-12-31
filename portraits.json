@@ -12,7 +12,8 @@
     "surprised",
     "flirty",
     "combat",
-    "combat_damaged"
+    "combat_damaged",
+    "sleepy"
   ],
   "fallback": [
     "requested expression",
