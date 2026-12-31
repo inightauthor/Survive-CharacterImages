@@ -44,6 +44,7 @@ Show portraits when an NPC first speaks in a response or when their expression m
 | Happy | `happy.png` | Warmth, happiness, smiling |
 | Laughing | `laughing.png` | Laughter or playful amusement |
 | Blushing | `blushing.png` | Embarrassment or visible fluster |
+| Flirty | `flirty.png` | Playful romantic teasing or flirtation |
 | Serious | `serious.png` | Focus, concern, important discussion |
 | Angry | `angry.png` | Anger or confrontation |
 | Sad | `sad.png` | Sorrow or grief |
