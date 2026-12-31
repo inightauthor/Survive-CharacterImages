@@ -4,7 +4,6 @@
   "directory": "characters",
   "expressions": [
     "base",
-    "happy",
     "laughing",
     "blushing",
     "serious",
